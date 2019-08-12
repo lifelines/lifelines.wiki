@@ -1,11 +1,13 @@
-# Terminology
+Terminology
+====
 1. UTF-8
     This refers to support for encoding of ISO/IEC-10646 or Unicode version 12.1 or later
     code points as a string of bytes.
 2. latin1
     refers to ISO/IEC-8859-1 encoding of 256 characters in 8 bit bytes
 
-# Areas of lifelines affected by UTF-8
+Areas of lifelines affected by UTF-8
+====
 
 1.  UI properly displaying translated messages
     Should we require that all messages gettext deals with are UTF-8
