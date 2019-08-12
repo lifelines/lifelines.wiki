@@ -1,1 +1,2 @@
-UTF-8 Support
+Plan to add Support of UTF-8 to lifelines
+Areas requiring changes
