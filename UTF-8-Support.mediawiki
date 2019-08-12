@@ -5,9 +5,9 @@ Terminology
     code points as a string of bytes.
 2. latin1
     refers to ISO/IEC-8859-1 encoding of 256 characters in 8 bit bytes
-    
+
 Areas of lifelines affected by UTF-8
-====================================
+===================================
 
 1.  UI properly displaying translated messages
     Should we require that all messages gettext deals with are UTF-8
@@ -19,6 +19,7 @@ Areas of lifelines affected by UTF-8
 3. Report Interpreter
     Identify and fix routines that deal with characters, but now return byte positions
 4. gedlib/btree - is this truely lang agnostic, or does it need to be utf-8 aware
+
 5. properly manipulate UTF-8 text
    string constants, user records,..
 6. importing files
