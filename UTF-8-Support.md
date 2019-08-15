@@ -32,5 +32,15 @@ Areas of lifelines affected by UTF-8
 <dd>need to check and warn about invalid data when reading files
    scripts, gedcom files</dd>
 </dl>
-
-   
+# Remidies Required on UTF-8 character strings
+The changes needed fall into a few general categories.
+<dl>
+<dt>RCNT</dt>
+<dd>Count characters and convert byte positions to character positions</dd>
+<dt>RTRIM</dt>
+<dd>Trim UTF-8 characters from end of a string</dd>
+<dt>RWARN</td>
+<dd>Scan a string and issue warnings if data is not a valid UTF-8 string</dd>
+<dt>RWIDTH</dt>
+<dd>determine the display width of a UTF-8 string</dd>
+</dl>  
