@@ -25,4 +25,5 @@ Areas of lifelines affected by UTF-8
 6. importing files
    need to check and warn about invalid data when reading files
    scripts, gedcom files
+
    
