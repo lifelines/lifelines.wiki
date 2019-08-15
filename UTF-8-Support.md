@@ -63,6 +63,7 @@ and then call wcswidth() or wcwidth(). wcswidth() simply fails if a non-printabl
 When used with RTRIM
 </dd>
 </dl>  
+
 # Issues
 A character is a very eluslive thing in UTF-8. 
 The Unicode standard uses terms like grapheme clusters and text elements to describe things that a user
