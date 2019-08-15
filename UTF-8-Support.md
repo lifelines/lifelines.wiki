@@ -56,9 +56,14 @@ we can actually deliver information about why a character is bad. Not only do th
 mentioned routines just fail if a bad char is found, they don't reveal why, or how far to move ahead
 to continue checking the string for additional errors. If we don't care why a simple stumble
 forward approach (advance to the start of the next character) may be sufficient.
-<dd>determine the display width of a UTF-8 string</dd>
+<dd>determine the display width of a UTF-8 string
 <BR>
 This is found by a call to wcswidth(), yes you have to convert the UTF-8 string to UTF-16
 and then call wcswidth() or wcwidth(). wcswidth() simply fails if a non-printable character is found.
-When used with RTRIMt
+When used with RTRIM
+</dd>
 </dl>  
+# Issues
+A character is a very eluslive thing in UTF-8. 
+The Unicode standard uses terms like grapheme clusters and text elements to describe things that a user
+preceves as a single character, but are in fact of multiple UTF-8 characters.I've seen situations were up to 11 characters are combined to make onecharacter.  Splitting up these text elements as separate characters will essentially corrupt the data. This is a messy problem.
