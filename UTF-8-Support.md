@@ -55,7 +55,8 @@ character by character using mbtowc(), or doing the checks with a block of code 
 we can actually deliver information about why a character is bad. Not only do the afore
 mentioned routines just fail if a bad char is found, they don't reveal why, or how far to move ahead
 to continue checking the string for additional errors. If we don't care why a simple stumble
-forward approach (advance to the start of the next character) may be sufficient.
+forward approach (advance to the start of the next character) may be sufficient.</dd>
+<dt>RWIDTH<\dt>
 <dd>determine the display width of a UTF-8 string
 <BR>
 This is found by a call to wcswidth(), yes you have to convert the UTF-8 string to UTF-16
