@@ -1,6 +1,7 @@
 
-Terminology
-===
+# Terminology
+## header 2
+#### header 4
 <dl>
   <dt>UTF-8</dt>
   <dd>This refers to support for encoding of ISO/IEC-10646 or Unicode version 12.1 or later
