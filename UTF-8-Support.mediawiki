@@ -1,6 +1,6 @@
 
-#Terminology
-
+Terminology
+===
 <dl>
   <dt>UTF-8</dt>
   <dd>This refers to support for encoding of ISO/IEC-10646 or Unicode version 12.1 or later
@@ -9,7 +9,8 @@
   <dd>refers to ISO/IEC-8859-1 encoding of 256 characters in 8 bit bytes</dd>
 </dl>
 
-#Areas of lifelines affected by UTF-8
+Areas of lifelines affected by UTF-8
+===
 1.  UI properly displaying translated messages
     Should we require that all messages gettext deals with are UTF-8
     is there a way to select between say latin1 and ISO-10646 depending on locale for messages
