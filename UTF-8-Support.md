@@ -11,8 +11,7 @@
   <dd>ISO/IEC-8859-1 encoding of 256 characters in 8 bit bytes</dd
 </dl>
 
-Areas of lifelines affected by UTF-8
-===
+# Areas of lifelines affected by UTF-8
 
 <dl>
 <dt>UI properly displaying translated messages</dt>
@@ -32,7 +31,9 @@ Areas of lifelines affected by UTF-8
 <dd>need to check and warn about invalid data when reading files
    scripts, gedcom files</dd>
 </dl>
+
 # Remidies Required on UTF-8 character strings
+
 The changes needed fall into a few general categories.
 <dl>
 <dt>RCNT</dt>
