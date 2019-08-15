@@ -1,13 +1,14 @@
 
-Terminology
-===
-
+# Terminology
 <dl>
   <dt>UTF-8</dt>
-  <dd>This refers to support for encoding of ISO/IEC-10646 or Unicode version 12.1 or later
+  <dd>encoding characters with ISO/IEC-10646 or Unicode version 12.1 or later
     code points as a string of bytes.</dd>
+<dt>UTF-16</dt>
+<dd>encoding characters with ISO/IEC-10646 or Unicode version 12.1 or later
+    code points as 16 bit characters</dd>
   <dt>latin1</dt>
-  <dd>refers to ISO/IEC-8859-1 encoding of 256 characters in 8 bit bytes</dd>
+  <dd>ISO/IEC-8859-1 encoding of 256 characters in 8 bit bytes</dd
 </dl>
 
 Areas of lifelines affected by UTF-8
