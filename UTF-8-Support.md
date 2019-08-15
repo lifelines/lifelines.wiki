@@ -67,4 +67,4 @@ When used with RTRIM
 # Issues
 A character is a very eluslive thing in UTF-8. 
 The Unicode standard uses terms like grapheme clusters and text elements to describe things that a user
-preceves as a single character, but are in fact of multiple UTF-8 characters.I've seen situations were up to 11 characters are combined to make onecharacter.  Splitting up these text elements as separate characters will essentially corrupt the data. This is a messy problem.
+perceives as a single character, but are in fact of multiple UTF-8 characters. I've seen situations were up to 11 characters are combined to make one character.  Splitting up these text elements as separate characters will essentially corrupt the data. This is a messy problem.
