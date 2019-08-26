@@ -66,6 +66,14 @@ When used with RTRIM
 </dl>  
 
 # Issues
-A character is a very eluslive thing in UTF-8. 
-The Unicode standard uses terms like grapheme clusters and text elements to describe things that a user
-perceives as a single character, but are in fact of multiple UTF-8 characters. I've seen situations were up to 11 characters are combined to make one character.  Splitting up these text elements as separate characters will essentially corrupt the data. This is a messy problem.
+A character is a very elusive thing in UTF-8. First, each UTF-8 character is 1 to 4 bytes long. Next,
+legacy grapheme's are a number of UTF-8 characters which together make up a user perceived visual character.
+Then there are extended grapheme clusters which were added later and include yet more rules for determining breaks between visual characters. Splitting up these text elements as separate characters will essentially corrupt the data. Libraries exist to handle this situation. Ans some seem to handle it.
+
+The libraries I've seen to detect character breaks require conversion from UTF-8 to UTF-16 first.
+
+Despite the original goal of each code point represents a unique character, the Unicode standards now have equivalence classes of characters which are the 'same' (e.g. there is a code point for é, but it is also represented by a grapheme, e followed by a combining character acute). There are also equivalence classes of
+characters of things that are the same in many cases.  For example for string comparison a ff and the ligature ﬀ should compare equal. There are even algorithms to 'Normalize' strings for the purposes of comparison.
+
+We may need yet another data type for unicode string to manage having an internal representation and a external representation.
+
