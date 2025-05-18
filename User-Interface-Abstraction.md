@@ -4,7 +4,7 @@ The user interface abstraction serves as the middle layer between the actual use
 It needs to be generic enough to be useful for any type of UI in any context that the application can provide.
 In both simple and advanced input cases this may require callbacks to provide input validation and/or list population support.
 
-This is a rough overview of a plan to develop such an abstraction for LifeLines
+This is a rough overview of these concepts with a view to develop such an abstraction for LifeLines
 
 # Initialization and Termination
 
